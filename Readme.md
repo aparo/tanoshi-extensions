@@ -1,9 +1,11 @@
 # Tanoshi Extensions
+
 This repository host extenstions for tanoshi
 
 ## Source list
+
 | ID  | Name                | Note                                       | Status  |
-|-----|---------------------|--------------------------------------------|---------|
+| --- | ------------------- | ------------------------------------------ | ------- |
 | 2   | Mangadex            |                                            | Active  |
 | 3   | Mangasee            | Site closed                                | Removed |
 | 4   | Manga4Life          | Site closed                                | Removed |
@@ -31,5 +33,18 @@ This repository host extenstions for tanoshi
 | 26  | LeviatanScans       |                                            | Active  |
 | 27  | MangaTX             | Site closed                                | Removed |
 | 28  | WeebCentral         |                                            | Active  |
+| 29  | All Porn Comix      | allporncomics.co (Madara, Cloudflare)      | Active  |
+| 30  | MangaCrazy          | mangacrazy.net (Madara)                    | Active  |
+| 31  | Comics Valley       | comicsvalley.com (Madara)                  | Active  |
+| 32  | Grabber Zone        | grabber.zone (Madara)                      | Active  |
+| 35  | Elite Babes         | elitebabes.com (Masonry, Cloudflare)       | Active  |
+| 36  | Femjoy Hunter       | femjoyhunter.com (Masonry, Cloudflare)     | Active  |
+| 37  | FTV Hunter          | ftvhunter.com (Masonry, Cloudflare)        | Active  |
+| 38  | Joymii Hub          | joymiihub.com (Masonry, Cloudflare)        | Active  |
+| 39  | Metart Hunter       | metarthunter.com (Masonry, Cloudflare)     | Active  |
+| 40  | Playmate Hunter     | pmatehunter.com (Masonry, Cloudflare)      | Active  |
+| 41  | XArt Hunter         | xarthunter.com (Masonry, Cloudflare)       | Active  |
+
 ## Diclaimer
+
 The developer of this application does not host any content and does not have affiliation with any content provider.

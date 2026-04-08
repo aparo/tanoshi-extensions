@@ -1,0 +1,12 @@
+[package]
+name = "masonry"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+networking = { path = "../networking" }
+tanoshi-lib = { git = "https://github.com/luigi311/tanoshi", tag = "v0.38.0" }
+scraper = "0.26"
+anyhow = "1"
+bytes = "1"
+urlencoding = "2.1.3"

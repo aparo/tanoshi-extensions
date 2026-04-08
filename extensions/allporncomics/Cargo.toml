@@ -1,0 +1,16 @@
+[package]
+name = "allporncomix"
+version = "0.5.3"
+edition = "2024"
+
+[lib]
+name = "allporncomix"
+crate-type = ["cdylib"]
+
+[dependencies]
+networking = { path = "../../common/networking" }
+tanoshi-lib = { git = "https://github.com/luigi311/tanoshi", tag = "v0.38.0" }
+madara = { path = "../../common/madara" }
+anyhow = "1"
+lazy_static = "1"
+bytes = "1"

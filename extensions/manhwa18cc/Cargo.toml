@@ -11,6 +11,6 @@ networking = { path = "../../common/networking" }
 tanoshi-lib = { git = "https://github.com/luigi311/tanoshi", tag = "v0.38.0" }
 madara = { path = "../../common/madara" }
 anyhow = "1"
-scraper = "0.24"
+scraper = "0.26"
 lazy_static = "1"
 bytes = "1"

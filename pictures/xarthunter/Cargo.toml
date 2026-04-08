@@ -1,0 +1,15 @@
+[package]
+name = "xarthunter"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+networking = { path = "../../common/networking" }
+tanoshi-lib = { git = "https://github.com/luigi311/tanoshi", tag = "v0.38.0" }
+masonry = { path = "../../common/masonry" }
+anyhow = "1"
+lazy_static = "1"
+bytes = "1"
